@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="100%" height="100%">
+  <defs>
+    <radialGradient id="ngoRedBg" cx="40%" cy="30%" r="75%">
+      <stop offset="0%" stop-color="#ff1a1a" />
+      <stop offset="50%" stop-color="#dd0812" />
+      <stop offset="100%" stop-color="#990008" />
+    </radialGradient>
+  </defs>
+  <!-- Background Red -->
+  <rect width="512" height="512" fill="url(#ngoRedBg)" rx="48" />
+
+  <!-- Stylized 吴 Emblem (White on Red) -->
+  <g fill="none" stroke="#ffffff" stroke-width="28" stroke-linecap="square" stroke-linejoin="miter">
+    <!-- Outer Circle Arc with left gap at (90, 276) -->
+    <!-- Arc starts from left gap (90, 276) around bottom, right, top and back to (90, 276) with opening -->
+    <!-- Center (256, 256), Radius 175 -->
+    <!-- Left break: from angle ~185 deg to ~175 deg -->
+    <path d="M 81,256 A 175 175 0 1 0 431,256 A 175 175 0 0 0 81,256" stroke-width="28" />
+
+    <!-- Top Rectangle (口) -->
+    <rect x="166" y="142" width="180" height="74" fill="none" stroke="#ffffff" stroke-width="28" />
+
+    <!-- Under-rectangle horizontal bar -->
+    <line x1="146" y1="250" x2="366" y2="250" stroke="#ffffff" stroke-width="28" />
+
+    <!-- Center vertical connection -->
+    <line x1="256" y1="250" x2="256" y2="304" stroke="#ffffff" stroke-width="28" />
+
+    <!-- Main horizontal line extending across through center -->
+    <line x1="81" y1="304" x2="431" y2="304" stroke="#ffffff" stroke-width="28" />
+
+    <!-- Left diagonal leg stroke -->
+    <line x1="256" y1="304" x2="162" y2="398" stroke="#ffffff" stroke-width="28" />
+
+    <!-- Right diagonal leg stroke -->
+    <line x1="256" y1="304" x2="350" y2="398" stroke="#ffffff" stroke-width="28" />
+  </g>
+</svg>
